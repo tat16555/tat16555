@@ -1,25 +1,30 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
+# 😎 Hey, I'm Tat!
 
-<p>Welcome to my page! <br> 
-I'm tat, Fullstack developer from 
-<img src="https://cdn-icons-png.flaticon.com/512/197/197452.png" width="13"/> <b>Bangkok, Thailand</b>.
-</p>
-<p>https://tat16555.github.io/portfolio_Tat.github.io/<p>
-<h3>Things I code with</h3>
-<p>
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="API" src="https://img.shields.io/badge/API-00BFFF?style=flat-square&logo=api&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
-<h3>Where to find me</h3>
-<p>
-<a href="https://github.com/tat16555" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> 
-</p>
+I'm Pannatat, a developer from Bangkok, Thailand 🇹🇭<br>
+I build web apps and automate the boring stuff.
+
+[Portfolio](https://tat16555.github.io/portfolio_Tat.github.io/) · [Email me](mailto:pannatat.b@gmail.com)
+
+### Things I code with
+
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-735900?style=flat-square&amp;logo=javascript&amp;logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2465A8?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-12637E?style=flat-square&amp;logo=react&amp;logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-535B91?style=flat-square&amp;logo=php&amp;logoColor=white">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-C33429?style=flat-square&amp;logo=laravel&amp;logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-30648F?style=flat-square&amp;logo=python&amp;logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00766D?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-126287?style=flat-square&amp;logo=mysql&amp;logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-1666B2?style=flat-square&amp;logo=docker&amp;logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-B63C22?style=flat-square&amp;logo=git&amp;logoColor=white">
+
+### AI tools
+
+<img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-087F68?style=flat-square">
+<img alt="Codex" src="https://img.shields.io/badge/Codex-303849?style=flat-square">
+<img alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-7644AE?style=flat-square">
+<img alt="ModelBench" src="https://img.shields.io/badge/ModelBench-126961?style=flat-square">
+
+### What I'm building
+
+[**ModelBench**](https://github.com/tat16555/ModelBench) — a local tool for comparing how AI models answer questions in Thai and English.
