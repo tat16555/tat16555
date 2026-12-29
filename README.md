@@ -13,6 +13,3 @@ I build web apps and automate the boring stuff.
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-087F68?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-303849?style=flat-square) ![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-7644AE?style=flat-square) ![ModelBench](https://img.shields.io/badge/ModelBench-126961?style=flat-square)
 
-### What I'm building
-
-[**ModelBench**](https://github.com/tat16555/ModelBench) — a local tool for comparing how AI models answer questions in Thai and English.
